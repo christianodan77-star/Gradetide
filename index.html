@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Gradetide offers CBE-aligned exam papers, revision guides, reference sheets, and competency-based rubrics for Kenyan learners in Grades 7-12."
+    />
+    <title>Gradetide | CBE Resources for Grades 7-12</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Alegreya:wght@600;700;800&family=Public+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+    <header class="site-header">
+      <a class="brand" href="#main-content" aria-label="Gradetide home">
+        <span class="brand-mark">Gt</span>
+        <span>Gradetide</span>
+      </a>
+      <nav aria-label="Primary navigation">
+        <a href="#catalog">Catalog</a>
+        <a href="#pathways">Pathways</a>
+        <a href="#rubrics">Rubrics</a>
+      </nav>
+      <a class="header-action" href="#catalog">Browse resources</a>
+    </header>
+
+    <main id="main-content">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow">Kenyan CBE study resources</p>
+          <h1 id="hero-title">Exam practice built around how CBC is actually assessed.</h1>
+          <p class="hero-lede">
+            Gradetide organizes exam papers, revision guides, and reference sheets for Grades 7-12
+            around the official KICD curriculum design, then pairs answers with competency-based
+            marking rubrics.
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="#catalog">Find a paper</a>
+            <a class="button secondary" href="#rubrics">View rubric model</a>
+          </div>
+        </div>
+        <figure class="hero-art">
+          <img
+            src="assets/gradetide-resource-map.png"
+            alt="Illustrated Gradetide resource map showing papers, guides, and rubrics for Grades 7 to 12"
+          />
+        </figure>
+      </section>
+
+      <section class="stats-strip" aria-label="Gradetide coverage">
+        <div>
+          <strong>7-9</strong>
+          <span>Junior School fixed subject coverage</span>
+        </div>
+        <div>
+          <strong>10-12</strong>
+          <span>Senior School pathway-ready resources</span>
+        </div>
+        <div>
+          <strong>3</strong>
+          <span>STEM, Social Sciences, Arts & Sports tracks</span>
+        </div>
+        <div>
+          <strong>4-part</strong>
+          <span>Competency rubric on every paper</span>
+        </div>
+      </section>
+
+      <section id="catalog" class="catalog-section" aria-labelledby="catalog-title">
+        <div class="section-heading">
+          <p class="eyebrow">Resource finder</p>
+          <h2 id="catalog-title">Start with the learner's grade and pathway.</h2>
+          <p>
+            Filter the catalog to preview how Gradetide separates Junior School fundamentals from
+            Senior School pathway specialization.
+          </p>
+        </div>
+
+        <div class="finder">
+          <fieldset class="control-panel">
+            <legend>Catalog filters</legend>
+            <label for="gradeFilter">Grade</label>
+            <select id="gradeFilter">
+              <option value="all">All grades</option>
+              <option value="7">Grade 7</option>
+              <option value="8">Grade 8</option>
+              <option value="9">Grade 9</option>
+              <option value="10">Grade 10</option>
+              <option value="11">Grade 11</option>
+              <option value="12">Grade 12</option>
+            </select>
+
+            <label for="pathwayFilter">Pathway</label>
+            <select id="pathwayFilter">
+              <option value="all">All pathways</option>
+              <option value="junior">Junior School</option>
+              <option value="stem">STEM</option>
+              <option value="social">Social Sciences</option>
+              <option value="arts">Arts & Sports</option>
+            </select>
+          </fieldset>
+
+          <p class="sr-only" id="resourceStatus" aria-live="polite"></p>
+          <div
+            class="resource-grid"
+            id="resourceGrid"
+            role="list"
+            aria-labelledby="catalog-title"
+            aria-describedby="resourceStatus"
+          ></div>
+        </div>
+      </section>
+
+      <section id="pathways" class="pathways-section" aria-labelledby="pathways-title">
+        <div class="section-heading compact">
+          <p class="eyebrow">Coverage model</p>
+          <h2 id="pathways-title">One catalog, two school structures.</h2>
+        </div>
+        <div class="pathway-layout">
+          <article class="pathway-feature junior">
+            <span class="pathway-label">Junior School</span>
+            <h3>Fixed subject support for Grades 7-9</h3>
+            <p>
+              Papers and guides are grouped by learning area, strand, sub-strand, and expected
+              competency so learners practise the same thinking demanded in class.
+            </p>
+          </article>
+          <article class="pathway-feature senior">
+            <span class="pathway-label">Senior School</span>
+            <h3>Specialized tracks for Grades 10-12</h3>
+            <p>
+              STEM, Social Sciences, and Arts & Sports resources keep pathway identity visible
+              while preserving consistent marking criteria across subjects.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section id="rubrics" class="rubric-section" aria-labelledby="rubric-title">
+        <div class="rubric-copy">
+          <p class="eyebrow">Beyond answer keys</p>
+          <h2 id="rubric-title">Rubrics explain what earns marks.</h2>
+          <p>
+            Each paper can be paired with an assessment grid that separates knowledge, application,
+            communication, and values or attitudes. Teachers can mark consistently; learners can see
+            exactly what to improve.
+          </p>
+        </div>
+        <div class="rubric-board" role="list" aria-label="Competency rubric categories">
+          <div role="listitem">
+            <span>01</span>
+            <strong>Understanding</strong>
+            <p>Checks concepts, vocabulary, procedures, and curriculum outcomes.</p>
+          </div>
+          <div role="listitem">
+            <span>02</span>
+            <strong>Application</strong>
+            <p>Rewards correct use of knowledge in practical Kenyan contexts.</p>
+          </div>
+          <div role="listitem">
+            <span>03</span>
+            <strong>Communication</strong>
+            <p>Marks reasoning, working, labeling, diagrams, and explanations.</p>
+          </div>
+          <div role="listitem">
+            <span>04</span>
+            <strong>Values</strong>
+            <p>Captures collaboration, responsibility, creativity, and self-direction.</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <strong>Gradetide</strong>
+      <span>CBE-aligned papers, revision guides, and reference sheets for Kenyan learners.</span>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
